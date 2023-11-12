@@ -2,7 +2,7 @@ This page explains the most important aspects of the architecture. To read more 
 
 ## Overall Architecture
 
-![Architecture](https://github.com/durasj/chipsandcode/assets/1062898/335ecce9-0f29-4684-9a05-89d6822bc3e1)
+![Architecture](https://github.com/durasj/chipsandcode/assets/1062898/ec2b4cc7-5d5d-4aed-8af9-fd6b18518bec)
 
 Chips and Code is primarily a client-side web application. This decision was made for two reasons:
 
