@@ -1,5 +1,3 @@
-# Architecture
-
 This page explains the most important aspects of the architecture. To read more about the decisions and the principles behind them, see [Chapter 4](https://research.chipsandcode.com/main.pdf).
 
 ## Overall Architecture
